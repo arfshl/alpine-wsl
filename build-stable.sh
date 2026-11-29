@@ -1,6 +1,5 @@
 #!/bin/sh
 export RELEASE=$(curl -s https://dl-cdn.alpinelinux.org/alpine/latest-stable/releases/x86_64/ | grep -oP 'alpine-standard-\K[0-9]+\.[0-9]+\.[0-9]+' | sort -V -r | head -n 1)
-ARCH=$(uname -m)
 case "$ARCH" in
     x86_64) ARCH=x86_64 ;;
     amd64) ARCH=x86_64 ;;
